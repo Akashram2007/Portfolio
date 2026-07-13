@@ -4,7 +4,7 @@ A modern, responsive, and interactive personal portfolio website showcasing my s
 
 ## 🚀 Live Demo
 
-🔗 **Coming Soon**
+🔗 **https://akashram2007.github.io/Portfolio/**
 
 ---
 
@@ -20,7 +20,7 @@ A modern, responsive, and interactive personal portfolio website showcasing my s
 
 | Certifications | Contact |
 |------|------|
-| ![Certificates](project-ss/portfolio/certifications-page.png) | ![Contact](project-ss/portfolio/contact-page.png) |
+| ![Certificates](project-ss/portfolio/certificates-page.png) | ![Contact](project-ss/portfolio/contact-page.png) |
 
 ---
 
