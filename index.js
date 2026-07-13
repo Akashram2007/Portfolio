@@ -86,8 +86,8 @@ const projects = {
       "project-ss/portfolio/certificates-page.png",
       "project-ss/portfolio/contact-page.png",
     ],
-    liveLink: "hello",
-    githubLink: "",
+    liveLink: "https://akashram2007.github.io/Portfolio/",
+    githubLink: "https://github.com/Akashram2007/Portfolio",
   },
 };
 
