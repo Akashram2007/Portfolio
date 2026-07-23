@@ -4,7 +4,7 @@ A modern, responsive, and interactive personal portfolio website showcasing my s
 
 ## 🚀 Live Demo
 
-🔗 **https://akashram2007.github.io/Portfolio/**
+🔗 **https://Akash-dev137.github.io/Portfolio/**
 
 ---
 
@@ -188,7 +188,7 @@ portfolio/
 
 📧 Email: **akashgram0103@gmail.com**
 
-💻 GitHub: **https://github.com/Akashram2007**
+💻 GitHub: **https://github.com/Akash-dev137**
 
 💼 LinkedIn: **https://linkedin.com/in/akash-dev137**
 
